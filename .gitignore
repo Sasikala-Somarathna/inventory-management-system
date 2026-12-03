@@ -1,0 +1,21 @@
+
+# Database credentials
+/config/database.php
+
+# Database backups
+*.sql
+*.sql.gz
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Environment secrets
+.env
+.env.*
+
+# Dependencies
+/vendor/
+/node_modules/

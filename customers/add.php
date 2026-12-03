@@ -1,0 +1,2 @@
+<?php
+// Customer management module
